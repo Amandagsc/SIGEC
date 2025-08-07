@@ -1,0 +1,15 @@
+.botao button{
+    background: linear-gradient(to bottom, #1d3b72, #0b1e3d);
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: 0.3s;
+
+}
+.botao button:hover{
+    background: linear-gradient(to bottom, #274d99, #0b1e3d);
+    transform: scale(1.05);
+}

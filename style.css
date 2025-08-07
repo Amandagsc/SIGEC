@@ -1,0 +1,72 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #0b1e3d;
+    background: linear-gradient(
+        to bottom,
+        #0b1e3d 0%,     /* azul naval topo */
+        #bfc5d0 40%,    /* cinza claro meio */
+        #ffffff 100%    /* branco final */
+    );
+    min-height: 100vh;
+}
+
+/* ===== Cabeçalho e Rodapé ===== */
+header, footer {
+    background-color: rgba(11, 30, 61, 0.9);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* ===== Conteúdo central ===== */
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* ===== Botões do Menu ===== */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 20px;
+    margin-top: 30px;
+}
+.menu a {
+
+    color: #274d99;
+    text-decoration: none;
+    font-size: 18px;
+    
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: linear-gradient(to bottom, #f8fafc, #eff3fa);
+}
+.botao button{
+    background: linear-gradient(to bottom, #1d3b72, #0b1e3d);
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: 0.3s;
+
+}
+.botao button:hover{
+    background: linear-gradient(to bottom, #274d99, #0b1e3d);
+    transform: scale(1.05);
+}
+
+
+
